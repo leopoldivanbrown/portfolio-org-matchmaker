@@ -1,0 +1,60 @@
+# Keep code/scripts/resources tracked; ignore sensitive/local data only.
+
+# Project datasets
+data/
+
+# Environment and local secret files
+.env
+.env.*
+*.env
+
+# Common credential exports/secrets
+*client_secret*.json
+*credentials*.json
+*service-account*.json
+*secret*.json
+n8n-*-backup*.json
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# General cache/temp files
+.cache/
+tmp/
+temp/
+*.tmp
+*.cache
+
+# Node/local tooling artifacts
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+dist/
+build/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local auth token cache
+token.pickle
